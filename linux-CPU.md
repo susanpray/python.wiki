@@ -1,5 +1,5 @@
 ====================================
-/polyhawk/script/get_node_status.sh
+
 
 rclock="$($_CMD date +"%r")"
 rtotalprocess="$($_CMD ps axue | grep -vE "^USER|grep|ps" | wc -l)"
